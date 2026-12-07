@@ -1,2 +1,3 @@
 # PROG101_ASSIGNMENT_JOSEPH-JUMA-KARGBO_905006748
-Solving logical problem on waste management
+Solving logical problem on waste management 
+This project focuses on designing a Smart Waste Management System for Sierra Leone. The proposed system will help residents report waste problems by providing their name, location, waste type and problem description. It will allow waste management workers to review reports, organise waste collection and update collection statuses. The project applies programming logic, algorithms, pseudocode and flowcharts to propose a practical solution that promotes environmental cleanliness and healthier communities.
